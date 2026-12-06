@@ -23,3 +23,10 @@ Output: Bronchial Asthma
 
 ## Technologies Used
 - Python, Pandas, Scikit-learn, Google Colab
+
+- ## Repo Structure
+
+- `Code_Alpha Task1.ipynb` - Credit Score Prediction
+- `Code_Alpha Task4.ipynb` - Disease Prediction System
+- `Training_Task4.csv` - Training Dataset (4920 records)
+- `Testing_Task4.csv` - Testing Dataset
